@@ -6,5 +6,10 @@ Built with Python, using tools from [MorphGNT](http://morphgnt.org/), SBLGNT, an
 * glosses.tsv: what make_glosses.py should generate, plus the one entry that it still misses.
 * reader.py: create reader's edition pdf of a passage.
 
-Glosses.tsv is under the CC BY-SA 3.0 license, since it uses MorphGNT.
+Glosses.tsv is under the CC BY-SA 3.0 license, since it uses MorphGNT. Everything else is MIT.
 
+At some point in the future, I would like to add Septuagint support.
+
+> Σπούδασον σεαυτὸν δόκιμον παραστῆσαι τῷ Θεῷ, ἐργάτην ἀνεπαίσχυντον, ὀρθοτομοῦντα τὸν λόγον τῆς ἀληθείας.
+>
+> 2 Timothy 2:15
