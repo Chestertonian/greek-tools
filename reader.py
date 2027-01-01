@@ -193,7 +193,12 @@ def main():
                          rw.load_glosses(), args.max)
     title = " ".join(args.reference.split())
     safe = re.sub(r"[^\w.-]+", "_", title)
-    out = Path(args.out or f"{safe}.pdf")
+    if args.out:
+        out = Path(args.out)
+    else:
+        folder = Path(__file__).with_name("reader_pdfs")
+        folder.mkdir(exist_ok=True)
+        out = folder / f"{safe}.pdf"
     build(out, title, tokens)
     print(f"Wrote {out}")
 
